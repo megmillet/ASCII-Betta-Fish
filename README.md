@@ -1,11 +1,11 @@
 # ASCII Betta
 
-A little ASCII betta fish that swims around your desktop while you work.
+A little ASCII betta fish that lives on your desktop.
 
 ![A pink ASCII betta fish swimming and eating food pellets](demo.gif)
 
-There is no score and no way to lose. The fish drifts around on top of your
-windows, and when you feel like it, you drop it some food.
+There is no score and no way to lose. The fish drifts around your
+desktop, behind your open apps, and when you feel like it, you drop it some food.
 
 - The fish glides, rests and flutters its fins on its own.
 - Click the food jar and it chases the falling pellets.
@@ -33,15 +33,12 @@ Skip this step if you already have Python 3.9 or newer.
 
 ### 3. Start it
 
-1. Click the address bar of the folder that contains `betta.py`, type `cmd` and
-   press Enter.
-2. Run:
+Double-click `betta.pyw`. If Windows asks which app to use, choose **Python**.
 
-   ```
-   pyw betta.py
-   ```
+The fish lives behind your open apps, so press Win+M to minimize them and see it.
 
-If nothing appears, run `py betta.py` instead, which shows any error message.
+If nothing appears, click the address bar of the folder, type `cmd`, press Enter
+and run `py betta.pyw`. That shows any error message.
 
 ## Controls
 
@@ -55,24 +52,25 @@ The bar on the jar shows how full the fish is. Above 95% it won't take more food
 
 ## Start it with Windows (optional)
 
-1. Rename `betta.py` to `betta.pyw`.
-2. Right-click it and create a shortcut.
-3. Press Win+R, type `shell:startup` and press Enter.
-4. Move the shortcut into the folder that opens.
+1. Right-click `betta.pyw` and create a shortcut.
+2. Press Win+R, type `shell:startup` and press Enter.
+3. Move the shortcut into the folder that opens.
 
 ## Mac and Linux
 
 The game is made for Windows. It also runs on Linux, where the fish sits in a
 small dark box. On Debian or Ubuntu, install the window toolkit first with
-`sudo apt install python3-tk`, then run `python3 betta.py`. It has not been
+`sudo apt install python3-tk`, then run `python3 betta.pyw`. It has not been
 tested on a Mac.
 
 ## Make it yours
 
-Open `betta.py` in any text editor:
+Open `betta.pyw` in any text editor:
 
 - `FRAMES` holds the fish art. Draw it facing right; the left-facing fish is
   mirrored for you.
+- `ALWAYS_ON_TOP` is `False` so the fish stays behind your apps. Set it to
+  `True` to let it swim over them.
 - `HOURS_UNTIL_HUNGRY` sets how quickly it gets hungry.
 - `FOOD_VALUE` sets how filling each pellet is.
 - `#ff5c8a` is the fish's color.
@@ -80,6 +78,8 @@ Open `betta.py` in any text editor:
 ## Good to know
 
 - The fish stays on your main monitor.
+- To see it, minimize your apps (Win+M does them all at once). The Show desktop
+  shortcut, Win+D, may hide the fish too.
 - Progress is saved in `.ascii_betta.json` in your user folder. Delete that file
   to start over, or when you remove the game.
 
